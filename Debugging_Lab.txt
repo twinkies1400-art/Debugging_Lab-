@@ -1,0 +1,40 @@
+#include <iostream>
+#include <string>
+
+int main() {
+    std::cout << "--- Starting Lab Program ---" << std::endl;
+
+    // Step 1: Initialize variables
+    int num1 = 10;
+    int num2 = 5;
+    int result_add = 0;
+    int result_mult = 0;
+    std::string final_message = "Calculation Complete!";
+
+    // Step 2: Perform some calculations
+    result_add = num1 + num2;
+    result_mult = num1 * num2;
+    int result_sub = num1 - num2;
+
+    // Step 3: Print the results
+    std::cout << "Number 1: " << num1 << std::endl;
+    std::cout << "Number 2: " << num2 << std::endl;
+    std::cout << "Sum: " << result_add << std::endl;
+    std::cout << "Product: " << result_mult << std::endl;
+    std::cout << "Difference: " << result_sub << std::endl;
+
+    std::cout << "Message: " << final_message << std::endl;
+
+    std::cout << "--- Program Finished ---" << std::endl;
+
+    return 0;
+}
+
+result_add = num1 + num2;
+
+std::cout << "Product: " << result_mult << std::endl;
+
+std::cout << "Number 1: " << num1 << std::endl;
+
+std::cout << "Message: " << final_message << std::endl;
+
